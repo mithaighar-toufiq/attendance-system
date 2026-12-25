@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Attendance System</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="topbar">
+  <div>
+    <h1>Attendance System</h1>
+    <p>Students and employees, QR check-in, monthly reports</p>
+  </div>
+  <div class="credit">Built by MITHAIGHAR TOUFIQ</div>
+</header>
+
+<main class="layout">
+  <section class="stats" id="stats"></section>
+
+  <section class="grid">
+    <div class="card">
+      <h2>Add Person</h2>
+      <form id="addForm">
+        <label>Full name
+          <input id="name" required minlength="2" placeholder="Example: Aarav Sharma">
+        </label>
+        <label>Type
+          <select id="type">
+            <option value="student">Student</option>
+            <option value="employee">Employee</option>
+          </select>
+        </label>
+        <label>ID / Code
+          <input id="code" required placeholder="Example: STU-003 or EMP-003">
+        </label>
+        <button type="submit">Add Person</button>
+        <p class="msg" id="addMsg"></p>
+      </form>
+    </div>
+
+    <div class="card">
+      <h2>QR Check-In</h2>
+      <p class="muted">Scan a QR code with any scanner, or type / paste the person code or QR payload below. Check-in marks the person present for the selected date.</p>
+      <form id="checkinForm">
+        <label>Code or QR payload
+          <input id="checkinCode" required placeholder="Example: STU-001">
+        </label>
+        <label>Date
+          <input id="checkinDate" type="date">
+        </label>
+        <button type="submit">Check In as Present</button>
+        <p class="msg" id="checkinMsg"></p>
+      </form>
+      <div id="qrBox" class="qr-box hidden">
+        <h3 id="qrTitle"></h3>
+        <img id="qrImg" alt="QR code">
+        <p class="muted" id="qrPayload"></p>
+      </div>
+    </div>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <h2>Mark Attendance</h2>
+      <div class="controls">
+        <label>Date <input id="markDate" type="date"></label>
+        <select id="filterType">
+          <option value="">All types</option>
+          <option value="student">Students</option>
+          <option value="employee">Employees</option>
+        </select>
+        <input id="search" placeholder="Search name or code">
+      </div>
+    </div>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Code</th><th>Name</th><th>Type</th><th>Status</th><th>Mark</th><th>QR</th><th></th></tr></thead>
+        <tbody id="peopleBody"></tbody>
+      </table>
+    </div>
+    <p class="msg" id="markMsg"></p>
+  </section>
+
+  <section class="card">
+    <div class="card-head">
+      <h2>Monthly Report</h2>
+      <div class="controls">
+        <label>Month <input id="reportMonth" type="month"></label>
+        <button id="loadReport" type="button">Load Report</button>
+      </div>
+    </div>
+    <p class="muted" id="reportMeta"></p>
+    <div class="table-wrap">
+      <table>
+        <thead><tr><th>Code</th><th>Name</th><th>Type</th><th>Present</th><th>Late</th><th>Absent</th><th>Total Days</th><th>Percentage</th></tr></thead>
+        <tbody id="reportBody"></tbody>
+      </table>
+    </div>
+  </section>
+</main>
+
+<footer>Attendance System &mdash; Built by MITHAIGHAR TOUFIQ</footer>
+<script src="app.js"></script>
+</body>
+</html>

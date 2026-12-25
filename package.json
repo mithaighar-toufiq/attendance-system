@@ -1,0 +1,1 @@
+{"author":"MITHAIGHAR TOUFIQ","dependencies":{"express":"^4.19.2","qrcode":"^1.5.4"},"description":"Attendance System with QR check-in and monthly reports. Built by MITHAIGHAR TOUFIQ","keywords":["attendance","express","qr-code","dashboard"],"license":"MIT","main":"server.js","name":"attendance-system","scripts":{"start":"node server.js"},"version":"1.0.0"}
