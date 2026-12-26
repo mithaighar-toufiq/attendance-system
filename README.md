@@ -1,3 +1,45 @@
+<div align="center">
+
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:050807,50:0a2e22,100:2dffb3&height=220&section=header&text=ATTENDANCE%20SYSTEM&fontSize=52&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=Attendance%20System%20-%20QR%20check-in%2C%20monthly%20reports%2C%20Node.js%20backend&descAlignY=60&descSize=16" width="100%"/>
+
+[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=700&size=20&duration=2200&pause=600&color=2DFFB3&center=true&vCenter=true&width=760&lines=Add%20students%20and%20employees%20with%20name%2C%20type%20%28student%2Femployee;Mark%20attendance%20as%20present%2C%20absent%2C%20or%20late%20for%20any%20date;QR%20code%20per%20person%2C%20generated%20with%20the%20qrcode%20npm%20package)](https://github.com/mithaighar-toufiq/attendance-system)
+
+![Language](https://img.shields.io/badge/Web-2dffb3?style=for-the-badge)
+![Stars](https://img.shields.io/github/stars/mithaighar-toufiq/attendance-system?style=for-the-badge&color=ffd700)
+![Built by](https://img.shields.io/badge/Built%20by-MITHAIGHAR%20TOUFIQ-black?style=for-the-badge)
+
+</div>
+
+---
+
+Attendance System - QR check-in, monthly reports, Node.js backend
+
+## Features
+
+| Feature | Details |
+|---|---|
+| **Feature** | Add students and employees with name, type (student/employee), and ID/code |
+| **Feature** | Mark attendance as present, absent, or late for any date |
+| **Feature** | QR code per person, generated with the qrcode npm package |
+| **QR check-in page section** | QR check-in page section: paste or type a code or scanned QR payload to mark present |
+| **Feature** | Monthly report with present, late, absent, total marked days, and percentage per person |
+| **Feature** | Dashboard summary for the selected date |
+| **Feature** | Search and filter by type |
+| **Feature** | JSON file store in data.json, auto-created with seed data on first run |
+
+## How It Works
+
+```mermaid
+flowchart LR
+    A[User] --> B[Attendance System]
+    B --> C[Core Features]
+    C --> D[Result]
+```
+
+---
+
+## Project Details
+
 # Attendance System
 
 A dark professional attendance dashboard for students and employees, with QR code check-in and monthly percentage reports. Node.js and Express backend, plain HTML/CSS/JavaScript frontend, JSON file storage.
@@ -83,3 +125,15 @@ attendance-system/
 - JSON file storage, no database setup needed
 
 Built by MITHAIGHAR TOUFIQ
+
+---
+
+<div align="center">
+
+### Built by MITHAIGHAR TOUFIQ
+
+Founder, TOUSI — Agentic AI Ecosystem
+
+[GitHub](https://github.com/mithaighar-toufiq) · [X](https://x.com/Toufiq_ts)
+
+</div>
